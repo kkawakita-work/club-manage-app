@@ -76,10 +76,7 @@ const StripePaymentForm: React.FC<StripePaymentFormProps> = ({ paymentId, member
         <PaymentElement 
           options={{
             layout: 'tabs',
-            defaultValues: {
-              // PayPayをデフォルトの支払い方法として推奨表示するため（PayPayが有効な場合）
-              paymentMethodOrder: ['paypay', 'card'],
-            }
+            paymentMethodOrder: ['paypay', 'card'],
           }} 
         />
       </div>
